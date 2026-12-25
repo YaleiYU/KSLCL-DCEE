@@ -23,7 +23,12 @@ It accompanies the paper published in *IEEE Transactions on Cybernetics (2026)*.
 - Main execution script  
 - Result plotting scripts  
 
-> ⚠️ Note: Due to file size limitations, PV simulation data files are not included. Please contact the author to obtain them.
+> ⚠️ Note: Due to file size limitations, the PV simulation data files are not included in this repository. They can be downloaded from [Google Drive](https://drive.google.com/drive/folders/1XkZMvWWHzhRnprPnRCZmMTTwT1ha049A?usp=sharing):
+> - `out_lksdcee_80400_111_t30s.mat` (KSLCL-DCEE)
+> - `out_dcee_80400_111_t30s.mat` (DCEE)
+> - `out_po_80400_111_t30s_n05.mat` (P&O)
+>
+> Place them in `Photovoltaic_systems/Plot_results/` before running the plotting scripts.
 
 ---
 
@@ -48,7 +53,7 @@ run('main_script_name.m')
 ```
 
 - Numerical simulation results are generated from scripts in the **Numerical Simulations** folder  
-- PV simulation results are generated from the **Photovoltaic Simulations** folder (data required)
+- PV simulation results are generated from the **Photovoltaic Simulations** folder (data required, see the download link above)
 
 ---
 
