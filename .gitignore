@@ -27,3 +27,6 @@ build/
 
 # Datasets
 **/Datasets/
+
+# PV simulation data (too large for GitHub)
+Photovoltaic_systems/Plot_results/out_*.mat
